@@ -169,9 +169,9 @@ In case, you are not sure on how to proceed with the Zoho Mail plugin, feel free
 = 1.6.1 =
 * Bug Fixes on from name langugae support issue.
 = 1.6.2 =
-* Security enhancements and bug fixes.
+* Security vulnerability fixed - CVE-2026-8174
 = 1.6.3 =
-* Bug fixes on bounce address
+* Content changes.
 
 == Upgrade Notice ==
 none

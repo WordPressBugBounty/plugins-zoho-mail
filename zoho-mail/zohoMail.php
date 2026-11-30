@@ -2,7 +2,7 @@
 //require_once('wp-load.php');
 /*
 Plugin Name: Zoho Mail
-Version: 1.6.3
+Version: 1.6.4
 Plugin URI: http://mail.zoho.com
 Author: Zoho Mail
 Author URI: https://www.zoho.com/mail/
@@ -46,7 +46,8 @@ function zm_get_domain_name()
     'zoho.com.au',
     'zoho.jp',
     'zohocloud.ca',
-    'zoho.sa'
+    'zoho.sa',
+    'zoho.uk'
   );
 
   return in_array($domain_name, $allowed_domains, true) ? $domain_name : 'zoho.com';
@@ -546,6 +547,7 @@ function zmail_integ_settings_callback()
                 <option value="zoho.jp" <?php if (get_option('zmail_integ_domain_name') === "zoho.jp") { ?>selected="true" <?php } ?>>mail.zoho.jp</option>
                 <option value="zohocloud.ca" <?php if (get_option('zmail_integ_domain_name') === "zohocloud.ca") { ?>selected="true" <?php } ?>>mail.zohocloud.ca</option>
                 <option value="zoho.sa" <?php if (get_option('zmail_integ_domain_name') === "zoho.sa") { ?>selected="true" <?php } ?>>mail.zoho.sa</option>
+                <option value="zoho.uk" <?php if (get_option('zmail_integ_domain_name') === "zoho.uk") { ?>selected="true" <?php } ?>>mail.zoho.uk</option>
               </select>
 
             </div>

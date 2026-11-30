@@ -5,7 +5,7 @@ Donate link: none
 Requires at least: 4.8
 Tested up to: 6.9
 Requires PHP: 5.6
-Stable tag: 1.6.3
+Stable tag: 1.6.4
 License: BSD
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -172,6 +172,8 @@ In case, you are not sure on how to proceed with the Zoho Mail plugin, feel free
 * Security vulnerability fixed - CVE-2026-8174
 = 1.6.3 =
 * Content changes.
+= 1.6.4 =
+* UK DC support changes.
 
 == Upgrade Notice ==
 none
